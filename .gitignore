@@ -1,5 +1,27 @@
-.env
+# Python environments and caches
 .venv/
+venv/
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# uv-generated files
+uv.lock
+.uv-cache/
+.uv-temp/
+
+# Generated application data
+**/chroma-db/
+**/chroma.sqlite3
+**/*.pdf
+**/*.bin
+
+# Local package/build output
+*.egg-info/
+build/
+dist/
